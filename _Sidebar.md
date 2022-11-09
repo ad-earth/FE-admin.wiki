@@ -1,4 +1,4 @@
-# 🌎 광고지구 Client Project
+# 🌎 광고지구 Admin Project
 ## [🙌 프로젝트 개요](https://github.com/ad-earth/FE-admin/wiki/Project-Summary)
 ## [🛠 기술 스택 및 라이브러리](https://github.com/ad-earth/FE-admin/wiki/Tech-Stack)
 ## [🧑‍🚀 유저 플로우 차트](https://github.com/ad-admin/FE-client/wiki/Flow-Chart)
