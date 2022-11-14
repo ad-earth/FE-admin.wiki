@@ -21,7 +21,7 @@
    ㄴ 📁 main
       ㄴ 📁 bestCards
 	 ㄴ 📄 BestCards.tsx           #컴포넌트
-	 ㄴ 📄 bestCards.module.scss        #컴포넌트 스타일
+	 ㄴ 📄 bestCards.module.scss   #컴포넌트 스타일
 	 ㄴ 📄 bestCards.type.ts       #컴포넌트 타입 (옵션)
 	 ㄴ 📄 useBestCard.ts          #컴포넌트 커스텀 훅 (옵션)
          ㄴ 📄 useGetBestCardQuery.ts  #컴포넌트 커스텀 훅 쿼리 (옵션)
