@@ -12,7 +12,7 @@
 <img src="https://user-images.githubusercontent.com/73993670/201628686-960d23d7-6f83-4f8c-a1d6-9dd3c5aa1857.png" width="40%">
 <img src="https://user-images.githubusercontent.com/73993670/201633046-c5990532-cf4f-4a9e-aaf4-90fb135fd989.png" width="40%" >
 <img src="https://user-images.githubusercontent.com/73993670/201628700-c86b866a-d902-4409-bdca-02f82e34fd91.png" width="80%" height="">
-
+글씨가 작아서 안보인다면 [크게 보기를 눌러주세요](https://www.figma.com/file/PhU5ITHbMHReiIQBqjD4IA/%EA%B4%91%EA%B3%A0%EC%A7%80%EA%B5%AC-%EC%9C%A0%EC%A0%80%ED%94%8C%EB%A1%9C%EC%9A%B0%EC%B0%A8%ED%8A%B8%2F-%EC%A0%95%EB%B3%B4%EA%B5%AC%EC%A1%B0?node-id=2%3A207) 👈🏼
 
 
 
