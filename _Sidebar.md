@@ -20,4 +20,10 @@
 * [📖 Commit Message Prefix](https://github.com/ad-earth/FE-admin/wiki/Commit-Message-Prefix)
 * [📖 Convention](https://github.com/ad-earth/FE-admin/wiki/Convention)
 ## 🚀 Troubleshooting
+* [💥 Troubleshooting1](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting1)
+* [💥 Troubleshooting2](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting2)
+* [💥 Troubleshooting3](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting3)
+* [💥 Troubleshooting4](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting4)
+* [💥 Troubleshooting5](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting5)
+* [💥 Troubleshooting6](https://github.com/ad-earth/FE-admin/wiki/Troubleshooting6)
 ## [💭 회고록](https://github.com/ad-earth/FE-admin/wiki/회고록)
